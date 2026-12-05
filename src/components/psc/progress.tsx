@@ -134,9 +134,6 @@ const wrapRadarLabel = (label: string) => {
   }, [''] as string[]);
 };
 
-/**
- * Component for client-side user progress metrics.
- */
 export default component$(() => {
   const { language } = useI18n();
   const checklists = useContext(ChecklistContext);

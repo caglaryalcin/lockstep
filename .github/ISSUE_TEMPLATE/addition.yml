@@ -3,7 +3,6 @@ description: 🆕 Suggest something to be added to the list
 title: '[ADDITION] <title>'
 labels: ['Suggested Addition', 'Awaiting Review']
 body:
-  # Location
   - type: input
     id: location
     attributes:
@@ -14,7 +13,6 @@ body:
     validations:
       required: true
 
-  # Addition Info
   - type: textarea
     id: addition
     attributes:
@@ -26,7 +24,6 @@ body:
     validations:
       required: true
 
-  # Can user submit PR
   - type: dropdown
     id: canImplement
     attributes:
@@ -40,7 +37,6 @@ body:
       required: false
 
 
-  # Confirmation checkboxes
   - type: checkboxes
     id: idiot-check
     attributes:

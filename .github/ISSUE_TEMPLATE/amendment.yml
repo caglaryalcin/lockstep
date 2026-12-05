@@ -3,7 +3,6 @@ description: ✏️ Suggest an edit or bring attention to a mistake
 title: '[AMENDMENT] <title>'
 labels: ['Suggested Amendment', 'Awaiting Review']
 body:
-  # Location
   - type: input
     id: location
     attributes:
@@ -14,7 +13,6 @@ body:
     validations:
       required: true
 
-  # Amendments description
   - type: textarea
     id: amendments
     attributes:
@@ -26,7 +24,6 @@ body:
     validations:
       required: true
 
-  # Can user submit PR
   - type: dropdown
     id: canImplement
     attributes:
@@ -40,7 +37,6 @@ body:
       required: false
 
 
-  # Confirmation checkboxes
   - type: checkboxes
     id: idiot-check
     attributes:

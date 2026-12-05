@@ -117,7 +117,6 @@ services:
     environment:
       PORT: "4174"
       PSC_SETTINGS_FILE: /data/lockstep-users.json
-      # Set to "false" to allow only the first account to be created.
       LOCKSTEP_REGISTRATION_ENABLED: "true"
     volumes:
       - lockstep-data:/data

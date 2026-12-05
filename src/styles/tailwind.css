@@ -16,17 +16,6 @@
 @source inline("{checked:,hover:}checkbox-{info,success,neutral,warning,error}");
 @source inline("hover:bg-{info,success,neutral,warning,error}");
 
-/*
- * --color-front/--color-back are registered in the @theme block above, which
- * Tailwind v4 evaluates at :root (<html>). data-theme, however, is only ever
- * set on <body> (see root.tsx / theme-store.ts), so :root never sees a
- * matching [data-theme="..."] rule and --color-front/--color-back permanently
- * resolve to their @theme fallback (the dark values) no matter which theme is
- * active. That's invisible in dark mode, since the fallback happens to match
- * it, but every other theme silently keeps a dark bg-back/text-front. Each
- * block below redeclares --color-front/--color-back at the same element the
- * attribute selector actually matches, so they pick up that theme's colors.
- */
 [data-theme="light"] {
   --front: 237 9% 86% / 0.75;
   --back: 237 9% 86% / 1;

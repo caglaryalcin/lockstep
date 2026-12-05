@@ -19,11 +19,9 @@ export const RouterHead = component$(() => {
 
   return (
     <>
-      {/* Basics */}
       <title>{head.title || brand.title}</title>
       <meta name="description" content={brand.tagline} />
       
-      {/* Site config */}
       <link rel="canonical" href={loc.url.href} />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <link rel="icon" type="image/png" href="/favicon.png" />
@@ -32,14 +30,12 @@ export const RouterHead = component$(() => {
       <meta name="theme-color" content={brand.themeColor} />
       <link rel="manifest" href="/manifest.json" />
 
-      {/* Open Graph / Facebook */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content={loc.url.href} />
       <meta property="og:title" content={brand.title} />
       <meta property="og:description" content={brand.tagline} />
       <meta property="og:image" content="/banner.png" />
 
-      {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:url" content={loc.url.href} />
       <meta name="twitter:title" content={brand.title} />

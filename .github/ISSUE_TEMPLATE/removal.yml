@@ -3,7 +3,6 @@ description: ❌ Suggest something that should be removed from the list
 title: '[REMOVAL] <title>'
 labels: ['Suggested Removal', 'Awaiting Review']
 body:
-  # Location
   - type: input
     id: location
     attributes:
@@ -14,7 +13,6 @@ body:
     validations:
       required: true
 
-  # Removal description
   - type: textarea
     id: removal
     attributes:
@@ -26,7 +24,6 @@ body:
     validations:
       required: true
 
-  # Can user submit PR
   - type: dropdown
     id: canImplement
     attributes:
@@ -39,7 +36,6 @@ body:
     validations:
       required: false
 
-  # Confirmation checkboxes
   - type: checkboxes
     id: idiot-check
     attributes:

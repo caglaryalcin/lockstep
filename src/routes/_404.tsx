@@ -1,4 +1,3 @@
-// src/routes/_404.tsx
 import { component$ } from '@builder.io/qwik';
 
 export default component$(() => {

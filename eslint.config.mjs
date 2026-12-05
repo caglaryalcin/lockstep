@@ -47,4 +47,10 @@ export default tseslint.config(
       "@typescript-eslint/no-unnecessary-condition": "warn",
     },
   },
+  {
+    files: ["src/components/furniture/footer.tsx"],
+    rules: {
+      "qwik/no-use-visible-task": "off",
+    },
+  },
 );

@@ -23,7 +23,6 @@ export default component$(() => {
   const { language } = useI18n();
   const availableUpdate = useSignal<AvailableUpdate | null>(null);
 
-  // eslint-disable-next-line qwik/no-use-visible-task
   useVisibleTask$(({ cleanup }) => {
     let active = true;
     let lastCheckedAt = 0;
@@ -63,7 +62,7 @@ export default component$(() => {
             : `${RELEASE_PAGE_PREFIX}v${latestVersion}`,
         };
       } catch {
-        // Keep a previously verified update visible if a later refresh fails.
+        return;
       } finally {
         if (requestController === controller) requestController = null;
       }
